@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine?</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Will you be my Valentine,MAMMAAAA? 💖</h1>
+  <div class="buttons">
+    <button id="yes" onclick="sayYes()">Yes 💕</button>
+    <button id="no" onmouseover="moveNo()">No 😅</button>
+  </div>
+	<div class="gif_container">
+            <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW5lenZyZHI5OXM2eW95b3pmMG40cWVrMDhtNjVuM3A4dGNxa2g2dSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/VM1fcpu2bKs1e2Kdbj/giphy.gif" alt="Cute GIF">
+        </div>
+  <script>
+    function moveNo() {
+      const noBtn = document.getElementById("no");
+      const container = document.querySelector(".buttons");
+      const maxX = container.clientWidth - noBtn.clientWidth;
+      const maxY = container.clientHeight - noBtn.clientHeight;
+      const randomX = Math.random() * maxX;
+      const randomY = Math.random() * maxY;
+      noBtn.style.left = randomX + "px";
+      noBtn.style.top = randomY + "px";
+    }
+    function sayYes() {
+      document.body.innerHTML = "<h1>YAY!I LOVE YOU 💘🥰 Happy Valentine’s Day!</h1>";
+    }
+ </div>
+	<div class="gif_container">
+            <img https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2w2NXNsems5anUwcHZsdWVud3VyYWd4a2UyMDBmMGVkb2RnMG9kaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/j64QIbCm2cVPwfidOw/giphy.gif>
+        </div>
+  </script>
+</body>
+</html>
